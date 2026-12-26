@@ -10,5 +10,9 @@
 	<v1.6>
 		<li>/</li>
 		<li>1.6</li>
-	</v1.6>	
+	</v1.6>
+	<v1.7> <!-- Currently no compelling reason to create a separate folder. -->
+		<li>/</li>
+		<li>1.6</li>
+	</v1.7>		
 </loadFolders>
